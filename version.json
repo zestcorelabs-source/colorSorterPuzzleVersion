@@ -1,8 +1,8 @@
 {
   "latestVersion": "1.0.3",
-  "minSupportedVersion": "1.0.1",
-  "latestVersionCode": 10,
-  "minSupportedVersionCode": 7,
+  "minSupportedVersion": "1.0.3",
+  "latestVersionCode": 11,
+  "minSupportedVersionCode": 11,
   "androidUrl": "https://play.google.com/store/apps/details?id=com.zestcorelabs.colorsortpuzzle",
   "iosUrl": "https://apps.apple.com/app/id000000000",
   "message": "A new version of Color Sort Puzzle is available!"
